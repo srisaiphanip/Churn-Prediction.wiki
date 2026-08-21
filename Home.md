@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🚀 Customer Churn Prediction with Random Forest &amp; SHAP</h1><p><strong>Predict Churn • Explain Predictions • Understand Customers</strong></p><hr><h2>🧠 What is this Project?</h2><p>Customer Churn Prediction is a machine learning project that predicts whether a customer is likely to <strong>leave a service or company</strong>.</p><p>The project uses a <strong>Random Forest Classifier</strong> for prediction and <strong>SHAP (SHapley Additive exPlanations)</strong> to explain the model's decisions.</p><h3>⭐ The main idea</h3><blockquote><p><strong>Don't just predict churn — understand why the customer is likely to churn.</strong></p></blockquote><p>This is where SHAP becomes the heart of the project.</p><hr><h2>🎯 Project Goals</h2>
+<!--StartFragment--><h1><span>🚀 Customer Churn Prediction with Random Forest &amp; SHAP</span></h1><p class="isSelectedEnd"><span>&lt;p align="center"&gt;</span></p><p class="isSelectedEnd"><strong><span>Predict Churn • Explain Predictions • Understand Customers</span></strong></p><p class="isSelectedEnd"><span>&lt;/p&gt;</span></p><div contenteditable="false"><hr></div><h2><span>🧠 What is this Project?</span></h2><p class="isSelectedEnd"><span>Customer Churn Prediction is a machine learning project that predicts whether a customer is likely to </span><strong><span>leave a service or company</span></strong><span>.</span></p><p class="isSelectedEnd"><span>The project uses a </span><strong><span>Random Forest Classifier</span></strong><span> for prediction and </span><strong><span>SHAP (SHapley Additive exPlanations)</span></strong><span> to explain the model's decisions.</span></p><h3><span>⭐ The main idea</span></h3><blockquote><p class="isSelectedEnd"><strong><span>Don't just predict churn — understand why the customer is likely to churn.</span></strong></p></blockquote><p class="isSelectedEnd"><span>This is where SHAP becomes the heart of the project.</span></p><div contenteditable="false"><hr></div><h2><span>🎯 Project Goals</span></h2>
 Goal | Description
 -- | --
 🔎 Analyze | Understand customer behavior and churn patterns
@@ -10,16 +10,11 @@ Goal | Description
 ❤️ Explain | Use SHAP to explain predictions
 💡 Understand | Identify the factors influencing churn
 
-<hr><h3>1️⃣ Clone the Repository</h3><pre><code class="language-bash">git clone https://github.com/your-username/your-repository.git
-cd your-repository
-</code></pre><p>Replace the URL with your actual repository URL.</p><h3>2️⃣ Create a Virtual Environment</h3><h4>Windows</h4><pre><code class="language-bash">python -m venv venv
-venv\Scripts\activate
-</code></pre><h4>macOS / Linux</h4><pre><code class="language-bash">python3 -m venv venv
-source venv/bin/activate
-</code></pre><h3>3️⃣ Install Dependencies</h3><p>If you have a <code inline="">requirements.txt</code> file:</p><pre><code class="language-bash">pip install -r requirements.txt
-</code></pre><p>Otherwise:</p><pre><code class="language-bash">pip install pandas numpy matplotlib scikit-learn shap jupyter
-</code></pre><h3>4️⃣ Start Jupyter Notebook</h3><pre><code class="language-bash">jupyter notebook
-</code></pre><h3>5️⃣ Run the Notebook</h3><p>Open the churn prediction notebook and execute the cells sequentially.</p><pre><code class="language-text">Data Loading
+<div contenteditable="false"><hr></div><p class="isSelectedEnd"><span>&lt;details&gt;
+&lt;summary&gt;&lt;h2&gt;▶️ Getting Started&lt;/h2&gt;&lt;/summary&gt;</span></p><h3><span>1️⃣ Clone the Repository</span></h3><pre dir="ltr"><code dir="ltr"><span>git clone https://github.com/your-username/your-repository.git
+cd your-repository</span></code></pre><p class="isSelectedEnd"><span>Replace the URL with your actual repository URL.</span></p><h3><span>2️⃣ Create a Virtual Environment</span></h3><h4><span>Windows</span></h4><pre dir="ltr"><code dir="ltr"><span>python -m venv venv
+venv\Scripts\activate</span></code></pre><h4><span>macOS / Linux</span></h4><pre dir="ltr"><code dir="ltr"><span>python3 -m venv venv
+source venv/bin/activate</span></code></pre><h3><span>3️⃣ Install Dependencies</span></h3><p class="isSelectedEnd"><span>If you have a </span><code dir="ltr"><span>requirements.txt</span></code><span> file:</span></p><pre dir="ltr"><code dir="ltr"><span>pip install -r requirements.txt</span></code></pre><p class="isSelectedEnd"><span>Otherwise:</span></p><pre dir="ltr"><code dir="ltr"><span>pip install pandas numpy matplotlib scikit-learn shap jupyter</span></code></pre><h3><span>4️⃣ Start Jupyter Notebook</span></h3><pre dir="ltr"><code dir="ltr"><span>jupyter notebook</span></code></pre><h3><span>5️⃣ Run the Notebook</span></h3><p class="isSelectedEnd"><span>Open the churn prediction notebook and execute the cells sequentially.</span></p><pre dir="ltr"><code dir="ltr"><span>Data Loading
      ↓
 Data Preprocessing
      ↓
@@ -31,7 +26,6 @@ Prediction
      ↓
 SHAP Analysis
      ↓
-Interpretation
-</code></pre><hr><h1>🚀 Future Improvements</h1><ul><li><p>🔧 Hyperparameter tuning for Random Forest</p></li><li><p>⚖️ Handle class imbalance if required</p></li><li><p>🌐 Deploy the prediction model as a web application</p></li><li><p>📊 Build an interactive SHAP dashboard</p></li><li><p>⚡ Integrate real-time customer data</p></li><li><p>🎯 Generate personalized retention recommendations</p></li></ul><hr><h1>🏁 Conclusion</h1><p>This project demonstrates how <strong>machine learning and explainable AI can work together</strong> to solve a real-world business problem.</p><p>The <strong>Random Forest Classifier</strong> predicts customer churn, while <strong>SHAP provides transparency into the model's decisions</strong>.</p><p>The key idea is simple:</p><blockquote><p>🌲 <strong>Predict the churn.</strong><br>❤️ <strong>Explain the churn.</strong><br>💡 <strong>Act on the insight.</strong></p></blockquote><p>This makes the project more than just a classification model — it becomes an <strong>interpretable customer churn analysis system</strong>.</p></body></html><!--EndFragment-->
+Interpretation</span></code></pre><p class="isSelectedEnd"><span>&lt;/details&gt;</span></p><div contenteditable="false"><hr></div><h1><span>🚀 Future Improvements</span></h1><ul data-spread="false"><li><span>🔧 Hyperparameter tuning for Random Forest</span></li><li><span>⚖️ Handle class imbalance if required</span></li><li><span>🌐 Deploy the prediction model as a web application</span></li><li><span>📊 Build an interactive SHAP dashboard</span></li><li><span>⚡ Integrate real-time customer data</span></li><li><span>🎯 Generate personalized retention recommendations</span></li></ul><div contenteditable="false"><hr></div><h1><span>🏁 Conclusion</span></h1><p class="isSelectedEnd"><span>This project demonstrates how </span><strong><span>machine learning and explainable AI can work together</span></strong><span> to solve a real-world business problem.</span></p><p class="isSelectedEnd"><span>The </span><strong><span>Random Forest Classifier</span></strong><span> predicts customer churn, while </span><strong><span>SHAP provides transparency into the model's decisions</span></strong><span>.</span></p><p><span>The key idea is simple:</span></p><!--EndFragment-->
 </body>
 </html>
